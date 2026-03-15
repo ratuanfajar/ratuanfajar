@@ -15,11 +15,12 @@ Building impactful AI solutions using Machine Learning, Deep Learning, and Gener
 ### AI Tools
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+<img src="https://cdn.simpleicons.org/huggingface" height="48"/>
 </p>
 
 ### Backend and Tools
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,flask" />
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,flask,linux" />
 </p>
 
 ## GitHub Statistics
